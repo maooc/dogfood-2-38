@@ -1,0 +1,17 @@
+==================================================
+Verifying Backend Setup
+==================================================
+
+[Test 1] Checking imports...
+  ✅ Core imports OK
+
+[Test 2] Importing app...
+  ✅ App imported successfully with 26 routes
+
+[Test 3] Checking database...
+  ✅ Database connection OK
+  ✅ Tables in database: ['article_tag', 'articles', 'categories', 'comments', 'tags', 'users']
+
+==================================================
+Backend verification completed!
+==================================================
